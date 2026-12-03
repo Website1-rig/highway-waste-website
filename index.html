@@ -1,0 +1,480 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171d1b">
+<meta name="description" content="Highway Waste — skip hire, waste removal and rubble removal in Pinetown and greater Durban.">
+<title>Highway Waste | Waste Removal & Skip Hire</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --dark:#171d1b;
+  --dark2:#222b26;
+  --green:#b8ed32;
+  --green2:#8ebd20;
+  --white:#fff;
+  --light:#f3f5f1;
+  --grey:#68736c;
+  --line:#e1e6df;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",sans-serif;color:var(--dark);line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;object-fit:cover}
+button,input,select,textarea{font:inherit}
+.container{width:min(calc(100% - 40px),var(--max));margin:auto}
+.topbar{background:var(--green);text-align:center;padding:9px 12px;font-size:11px;font-weight:800;letter-spacing:.13em}
+header{position:sticky;top:0;z-index:50;background:rgba(23,29,27,.98);color:white;border-bottom:1px solid #39423c}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-size:20px;font-weight:800;letter-spacing:-.04em;line-height:1.1}
+.brand-mark{width:43px;height:43px;display:grid;place-items:center;background:var(--green);color:var(--dark);border-radius:7px;font-size:24px;font-weight:900}
+.brand small{display:block;color:#aeb8b1;font-size:9px;letter-spacing:.2em;margin-top:5px}
+.nav-links{display:flex;align-items:center;gap:26px;font-size:13px;font-weight:700;color:#d8dfd9}
+.nav-links a:hover{color:var(--green)}
+.button,.nav-cta{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:var(--dark);font-weight:800;border:0;border-radius:4px;padding:14px 21px;cursor:pointer;transition:.2s}
+.button:hover,.nav-cta:hover{background:white;transform:translateY(-2px)}
+.menu-toggle{display:none;background:none;color:white;border:1px solid #657068;border-radius:4px;padding:7px 12px;font-size:22px}
+h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.12;letter-spacing:-.045em}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--green2);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
+.eyebrow:before{content:"";width:27px;height:2px;background:currentColor}
+.hero{min-height:670px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(10,16,12,.94),rgba(10,16,12,.75) 48%,rgba(10,16,12,.15)),url("https://www.highwaywaste.co.za/images/sizes_7_truck.jpg") center 52%/cover no-repeat}
+.hero-content{max-width:720px;padding:95px 0}
+.hero h1{font-size:clamp(44px,7vw,82px);font-weight:800}
+.hero h1 span{color:var(--green)}
+.hero p{max-width:540px;color:#d7ded8;font-size:17px;margin:24px 0 30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:13px}
+.button-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid #c8d0ca;color:white;padding:13px 20px;border-radius:4px;font-weight:700}
+.button-outline:hover{border-color:var(--green);color:var(--green)}
+.hero-location{margin-top:48px;font-size:11px;color:#c1cbc3;letter-spacing:.12em;text-transform:uppercase}
+.trust{background:var(--green);padding:20px 0}
+.trust-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.trust-item{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+section{padding:95px 0}
+.section-head{max-width:690px;margin-bottom:45px}
+.section-head h2{font-size:clamp(32px,4.5vw,52px)}
+.section-head p{color:var(--grey);margin-top:16px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.about-image{position:relative}
+.about-image img{height:450px;border-radius:7px}
+.image-tag{position:absolute;bottom:20px;left:20px;background:var(--green);padding:12px 17px;font-weight:800;font-size:11px;text-transform:uppercase}
+.about-copy h2{font-size:clamp(32px,4vw,48px)}
+.about-copy p{color:var(--grey);margin:18px 0}
+.check-list{list-style:none;margin:24px 0}
+.check-list li{font-weight:700;font-size:14px;margin:12px 0}
+.check-list li:before{content:"✓";color:var(--green2);margin-right:12px}
+.services{background:var(--light)}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.service-card{background:white;border-radius:6px;overflow:hidden;box-shadow:0 8px 28px #17251a0c;transition:.25s}
+.service-card:hover{transform:translateY(-5px)}
+.service-card img{height:190px}
+.service-body{padding:22px}
+.service-number{font-size:10px;font-weight:800;letter-spacing:.14em;color:var(--green2)}
+.service-body h3{font-size:20px;margin:9px 0}
+.service-body p{font-size:13px;color:var(--grey)}
+.fleet{background:var(--dark);color:white}
+.fleet .section-head p{color:#bac4bc}
+.fleet-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.fleet-card{position:relative;overflow:hidden;border-radius:6px;min-height:350px}
+.fleet-card img{height:100%;min-height:350px;transition:.4s}
+.fleet-card:hover img{transform:scale(1.04)}
+.fleet-card:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#000c)}
+.fleet-caption{position:absolute;z-index:2;bottom:23px;left:24px;font-family:Manrope,sans-serif;font-size:22px;font-weight:800}
+.fleet-caption small{display:block;color:var(--green);font:800 10px "DM Sans",sans-serif;letter-spacing:.15em;text-transform:uppercase;margin-bottom:7px}
+.skip-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;align-items:start}
+.skip-selector{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:25px}
+.skip-option{background:white;border:1px solid var(--line);border-radius:5px;padding:15px;text-align:left;cursor:pointer}
+.skip-option strong{display:block;font-size:19px}
+.skip-option span{font-size:11px;color:var(--grey)}
+.skip-option.active{border-color:var(--green2);background:#f3f9e7;box-shadow:inset 0 0 0 1px var(--green2)}
+.skip-detail{background:var(--dark);color:white;border-radius:6px;overflow:hidden}
+.skip-detail img{height:245px;object-fit:cover;background:#303a33}
+.skip-info{padding:30px}
+.skip-info .volume{color:var(--green);font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.skip-info h3{font-size:34px;margin:8px 0 18px}
+.skip-info p{font-size:13px;color:#c3ccc5;margin:9px 0}
+.skip-info strong{color:white}
+.skip-warning{border-left:3px solid var(--green);padding-left:13px;margin-top:20px!important;font-size:12px!important}
+.areas{background:var(--light)}
+.area-grid{display:flex;flex-wrap:wrap;gap:10px}
+.area-pill{background:white;border:1px solid var(--line);border-radius:4px;padding:11px 16px;font-size:13px;font-weight:700}
+.quote{background:var(--dark2);color:white}
+.quote-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start}
+.quote-copy h2{font-size:clamp(34px,4vw,49px)}
+.quote-copy>p{color:#c2cbc4;margin:18px 0}
+.contact-line{margin:23px 0}
+.contact-line small{display:block;color:var(--green);font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.contact-line a,.contact-line span{font-size:14px;font-weight:700}
+.quote-form{background:white;color:var(--dark);padding:32px;border-radius:6px}
+.quote-form h3{font-size:25px}
+.form-intro{font-size:13px;color:var(--grey);margin:8px 0 22px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{margin-bottom:13px}
+.field.full{grid-column:1/-1}
+label{display:block;font-size:10px;font-weight:800;margin-bottom:6px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #dce2da;border-radius:4px;background:#fbfcfa;color:var(--dark);outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--green2)}
+textarea{min-height:95px;resize:vertical}
+.quote-form .button{width:100%;margin-top:5px}
+.form-message{display:none;background:#eff8e3;color:#354b16;padding:13px;margin-top:14px;border-radius:4px;font-size:13px}
+.form-disclaimer{font-size:10px;color:#7a847d;margin-top:12px}
+footer{background:#101512;color:#d3dbd4;padding:45px 0 25px}
+.footer-main{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:30px}
+.footer-main p{max-width:330px;color:#9eaaa1;font-size:13px;margin-top:13px}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap;font-size:12px;font-weight:700}
+.footer-links a:hover{color:var(--green)}
+.footer-bottom{border-top:1px solid #303a33;padding-top:19px;color:#89958c;font-size:10px}
+.concept-note{max-width:750px;color:#89958c;font-size:10px;margin-top:10px}
+@media(max-width:900px){
+ .nav-links{gap:14px}.nav-cta{display:none}
+ .service-grid{grid-template-columns:1fr 1fr}
+ .about-grid,.skip-layout,.quote-grid{gap:30px}
+}
+@media(max-width:700px){
+ .container{width:calc(100% - 30px)}
+ .nav{height:70px}.menu-toggle{display:block}
+ .nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:var(--dark);padding:16px 20px;flex-direction:column;align-items:stretch;gap:0}
+ .nav-links.open{display:flex}
+ .nav-links a{padding:13px 5px;border-bottom:1px solid #354038}
+ .hero{min-height:600px;background-position:57% center}
+ .hero-content{padding:75px 0}
+ .hero p{font-size:15px}
+ .trust-inner{justify-content:flex-start;gap:13px 22px}
+ .trust-item{font-size:10px}
+ section{padding:70px 0}
+ .about-grid,.skip-layout,.quote-grid,.fleet-grid{grid-template-columns:1fr}
+ .about-image img{height:300px}
+ .service-grid{gap:12px}
+ .service-card img{height:145px}
+ .service-body{padding:15px}
+ .service-body h3{font-size:17px}
+ .service-body p{font-size:12px}
+ .fleet-card,.fleet-card img{min-height:260px}
+ .skip-detail img{height:210px}
+ .quote-form{padding:23px 18px}
+}
+@media(max-width:390px){
+ .service-grid{grid-template-columns:1fr}
+ .service-card img{height:190px}
+ .form-grid{grid-template-columns:1fr}
+ .field.full{grid-column:auto}
+}
+</style>
+</head>
+
+<body>
+<div class="topbar">WASTE REMOVAL · SKIP HIRE · RUBBLE REMOVAL</div>
+
+<header>
+ <div class="container nav">
+  <a class="brand" href="#home">
+   <span class="brand-mark">H</span>
+   <span>HIGHWAY WASTE<small>WASTE MANAGEMENT</small></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav class="nav-links" id="navLinks">
+   <a href="#about">About</a>
+   <a href="#services">Services</a>
+   <a href="#fleet">Our Trucks</a>
+   <a href="#skips">Skip Sizes</a>
+   <a href="#areas">Areas</a>
+   <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="#contact">REQUEST A QUOTE ↗</a>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">Highway Waste · Pinetown</div>
+   <h1>WASTE REMOVAL.<br><span>DONE RIGHT.</span></h1>
+   <p>Skip hire and waste removal solutions for residential, commercial, construction and industrial requirements.</p>
+   <div class="hero-actions">
+    <a class="button" href="#contact">REQUEST A QUOTE ↗</a>
+    <a class="button-outline" href="#services">EXPLORE OUR SERVICES</a>
+   </div>
+   <div class="hero-location">Serving Pinetown and greater Durban</div>
+  </div>
+ </div>
+</section>
+
+<div class="trust">
+ <div class="container trust-inner">
+  <div class="trust-item">✓ Owner-managed business</div>
+  <div class="trust-item">✓ Multiple skip sizes</div>
+  <div class="trust-item">✓ Domestic & commercial</div>
+  <div class="trust-item">✓ Greater Durban coverage</div>
+ </div>
+</div>
+
+<section id="about">
+ <div class="container about-grid">
+  <div class="about-image">
+   <img src="https://www.highwaywaste.co.za/images/sizes_11_truck.jpg" alt="Highway Waste 8-ton skip delivery truck" loading="lazy">
+   <div class="image-tag">Waste management solutions</div>
+  </div>
+  <div class="about-copy">
+   <div class="eyebrow">About Highway Waste</div>
+   <h2>Keeping your site clear. Keeping work moving.</h2>
+   <p>Highway Waste is an owner-managed waste management business based in Pinetown, KwaZulu-Natal, serving residential, commercial and industrial customers.</p>
+   <p>The company has been operating for over 12 years and provides waste removal and skip hire solutions for a range of requirements.</p>
+   <ul class="check-list">
+    <li>Residential and commercial waste removal</li>
+    <li>Skip sizes for different waste requirements</li>
+    <li>Waste disposal at registered waste sites, as stated by the company</li>
+   </ul>
+   <a class="button" href="#contact">CONTACT THE TEAM ↗</a>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">Our services</div>
+   <h2>One team. Different waste solutions.</h2>
+   <p>Explore the waste categories and removal services listed by Highway Waste.</p>
+  </div>
+  <div class="service-grid">
+   <article class="service-card">
+    <img src="https://www.highwaywaste.co.za/images/waste_type_garden.jpg" alt="Garden refuse waste" loading="lazy">
+    <div class="service-body"><span class="service-number">01 / GARDEN</span><h3>Garden Refuse</h3><p>Removal of garden waste from outdoor clean-ups, tree work and property maintenance.</p></div>
+   </article>
+   <article class="service-card">
+    <img src="https://www.highwaywaste.co.za/images/waste_type_general.jpg" alt="General waste removal" loading="lazy">
+    <div class="service-body"><span class="service-number">02 / GENERAL</span><h3>General Waste</h3><p>Waste removal options for household, residential and commercial clear-outs.</p></div>
+   </article>
+   <article class="service-card">
+    <img src="https://www.highwaywaste.co.za/images/waste_type_rubble.jpg" alt="Builders rubble" loading="lazy">
+    <div class="service-body"><span class="service-number">03 / BUILDING</span><h3>Builders' Rubble</h3><p>Skip hire for renovations, alterations and suitable construction waste.</p></div>
+   </article>
+   <article class="service-card">
+    <img src="https://www.highwaywaste.co.za/images/waste_type_industrial.jpg" alt="Industrial waste" loading="lazy">
+    <div class="service-body"><span class="service-number">04 / INDUSTRIAL</span><h3>Industrial Waste</h3><p>Waste skip solutions for businesses, factories and industrial premises.</p></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="fleet" id="fleet">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">Vehicles & equipment</div>
+   <h2>Built around the job that needs doing.</h2>
+   <p>Explore photographs of Highway Waste's larger delivery vehicles published on its website.</p>
+  </div>
+  <div class="fleet-grid">
+   <div class="fleet-card">
+    <img src="https://www.highwaywaste.co.za/images/sizes_7_truck.jpg" alt="Highway Waste 16-ton double-diff truck" loading="lazy">
+    <div class="fleet-caption"><small>Heavy-duty delivery</small>16-ton double-diff truck</div>
+   </div>
+   <div class="fleet-card">
+    <img src="https://www.highwaywaste.co.za/images/sizes_11_truck.jpg" alt="Highway Waste 8-ton truck" loading="lazy">
+    <div class="fleet-caption"><small>Skip delivery</small>8-ton truck</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="skips">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">Skip hire</div>
+   <h2>Find the right skip for your project.</h2>
+   <p>Select a skip size to view its published photograph, maximum weight and suitability.</p>
+  </div>
+  <div class="skip-layout">
+   <div>
+    <h3>Available skip sizes</h3>
+    <div class="skip-selector">
+     <button class="skip-option active" data-skip="2.5"><strong>2.5 m³</strong><span>Compact skip</span></button>
+     <button class="skip-option" data-skip="3.5"><strong>3.5 m³</strong><span>Medium skip</span></button>
+     <button class="skip-option" data-skip="5.5"><strong>5.5 m³</strong><span>Large skip</span></button>
+     <button class="skip-option" data-skip="7"><strong>7 m³</strong><span>Heavy-duty option</span></button>
+     <button class="skip-option" data-skip="11"><strong>11 m³</strong><span>Extra-large skip</span></button>
+    </div>
+   </div>
+   <div class="skip-detail">
+    <img id="skipImage" src="https://www.highwaywaste.co.za/images/sizes_2.5_skip.jpg" alt="Highway Waste 2.5 cubic metre skip">
+    <div class="skip-info">
+     <div class="volume" id="skipVolume">2.5 cubic metres</div>
+     <h3 id="skipTitle">2.5 m³ Skip</h3>
+     <p><strong>Maximum weight:</strong> <span id="skipWeight">2.5 tons</span></p>
+     <p><strong>Suitable for:</strong> <span id="skipUse">Garden refuse, mixed waste and building rubble.</span></p>
+     <p><strong>Delivery:</strong> <span id="skipDelivery">4-ton truck.</span></p>
+     <p class="skip-warning" id="skipWarning">Confirm waste type and loading requirements before ordering.</p>
+     <a class="button" href="#contact" id="skipQuote" style="margin-top:22px">ENQUIRE ABOUT THIS SKIP ↗</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="areas" id="areas">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">Service areas</div>
+   <h2>Serving greater Durban and surrounds.</h2>
+   <p>Highway Waste lists the following areas among its service locations. Contact the business to confirm service availability for your address.</p>
+  </div>
+  <div class="area-grid">
+   <span class="area-pill">Pinetown</span><span class="area-pill">Kloof</span>
+   <span class="area-pill">Gillitts</span><span class="area-pill">Hillcrest</span>
+   <span class="area-pill">Waterfall</span><span class="area-pill">Westville</span>
+   <span class="area-pill">Westmead</span><span class="area-pill">Durban</span>
+   <span class="area-pill">Durban North</span><span class="area-pill">Umhlanga</span>
+   <span class="area-pill">Umdloti</span><span class="area-pill">Ballito</span>
+  </div>
+ </div>
+</section>
+
+<section class="quote" id="contact">
+ <div class="container quote-grid">
+  <div class="quote-copy">
+   <div class="eyebrow">Get in touch</div>
+   <h2>Let's find the right waste solution.</h2>
+   <p>Tell us what needs to be removed, where the project is located and which skip size you may need.</p>
+   <div class="contact-line"><small>Visit us</small><span>5a Mason Street, Pinetown, KwaZulu-Natal</span></div>
+   <div class="contact-line"><small>Email</small><a href="mailto:baron@highwaywaste.co.za">baron@highwaywaste.co.za</a></div>
+   <div class="contact-line"><small>Telephone</small><span>Confirm current contact number with the business</span></div>
+  </div>
+
+  <form class="quote-form" id="quoteForm">
+   <h3>Request a quote</h3>
+   <p class="form-intro">Share a few details about your waste removal requirements.</p>
+   <div class="form-grid">
+    <div class="field"><label for="customerName">YOUR NAME</label><input id="customerName" type="text" placeholder="Full name" required></div>
+    <div class="field"><label for="customerEmail">EMAIL ADDRESS</label><input id="customerEmail" type="email" placeholder="you@example.com" required></div>
+    <div class="field"><label for="customerPhone">PHONE NUMBER</label><input id="customerPhone" type="tel" placeholder="Your contact number" required></div>
+    <div class="field"><label for="wasteType">TYPE OF WASTE</label>
+     <select id="wasteType" required>
+      <option value="">Choose waste type</option><option>Garden refuse</option><option>General waste</option><option>Builders' rubble</option><option>Industrial waste</option><option>Other</option>
+     </select>
+    </div>
+    <div class="field"><label for="skipSize">SKIP SIZE</label>
+     <select id="skipSize"><option value="">Not sure yet</option><option>2.5 m³</option><option>3.5 m³</option><option>5.5 m³</option><option>7 m³</option><option>11 m³</option></select>
+    </div>
+    <div class="field"><label for="jobLocation">JOB LOCATION</label><input id="jobLocation" type="text" placeholder="Suburb or area" required></div>
+    <div class="field full"><label for="message">PROJECT DETAILS</label><textarea id="message" placeholder="Describe the waste and what you need..."></textarea></div>
+   </div>
+   <button class="button" type="submit">SUBMIT DEMO ENQUIRY ↗</button>
+   <div class="form-message" id="formMessage" role="status">Demonstration completed. No enquiry has been sent to or stored by Highway Waste.</div>
+   <p class="form-disclaimer">Independent demonstration only. This form does not transmit or store personal information.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <div class="footer-main">
+   <div>
+    <a class="brand" href="#home"><span class="brand-mark">H</span><span>HIGHWAY WASTE<small>WASTE MANAGEMENT</small></span></a>
+    <p>Waste removal and skip hire solutions in Pinetown and surrounding areas.</p>
+   </div>
+   <nav class="footer-links">
+    <a href="#about">About</a><a href="#services">Services</a><a href="#fleet">Our Trucks</a><a href="#skips">Skip Sizes</a><a href="#contact">Contact</a>
+   </nav>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> Highway Waste website concept.</div>
+  <p class="concept-note">Independent demonstration — not commissioned or endorsed by Highway Waste. Photographs are displayed from the company's publicly accessible website. This concept and its form have not been approved by the business. Company approval is required before commercial publication or reuse.</p>
+ </div>
+</footer>
+
+<script>
+const menuToggle=document.getElementById("menuToggle");
+const navLinks=document.getElementById("navLinks");
+
+menuToggle.addEventListener("click",()=>{
+ const open=navLinks.classList.toggle("open");
+ menuToggle.setAttribute("aria-expanded",String(open));
+ menuToggle.textContent=open?"×":"☰";
+});
+navLinks.querySelectorAll("a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  navLinks.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded","false");
+  menuToggle.textContent="☰";
+ });
+});
+
+const skips={
+ "2.5":{
+  image:"https://www.highwaywaste.co.za/images/sizes_2.5_skip.jpg",
+  volume:"2.5 cubic metres",title:"2.5 m³ Skip",weight:"2.5 tons",
+  use:"Garden refuse, mixed waste and building rubble.",
+  delivery:"4-ton truck.",
+  warning:"Confirm waste type and loading requirements before ordering."
+ },
+ "3.5":{
+  image:"https://www.highwaywaste.co.za/images/sizes_3.5_skip.jpg",
+  volume:"3.5 cubic metres",title:"3.5 m³ Skip",weight:"3.5 tons",
+  use:"Garden refuse, mixed waste and building rubble.",
+  delivery:"4-ton truck.",
+  warning:"Confirm waste type and loading requirements before ordering."
+ },
+ "5.5":{
+  image:"https://www.highwaywaste.co.za/images/sizes_5.5_skip.jpg",
+  volume:"5.5 cubic metres",title:"5.5 m³ Skip",weight:"1.5 tons",
+  use:"Garden refuse and compactable mixed waste only.",
+  delivery:"4-ton truck.",
+  warning:"Not suitable for building rubble. Observe the 1.5-ton maximum weight."
+ },
+ "7":{
+  image:"https://www.highwaywaste.co.za/images/sizes_7_skip.jpg",
+  volume:"7 cubic metres",title:"7 m³ Skip",weight:"8 tons",
+  use:"Garden refuse, mixed waste and building rubble.",
+  delivery:"8-ton truck.",
+  warning:"For builders' rubble, a 16-ton double-diff heavy-duty truck is required."
+ },
+ "11":{
+  image:"https://www.highwaywaste.co.za/images/sizes_11_skip.jpg",
+  volume:"11 cubic metres",title:"11 m³ Skip",weight:"5 tons",
+  use:"Garden refuse and mixed waste only. No building rubble.",
+  delivery:"8-ton truck.",
+  warning:"Do not load builders' rubble into this skip. Observe the 5-ton maximum weight."
+ }
+};
+
+const skipButtons=document.querySelectorAll(".skip-option");
+const skipSelect=document.getElementById("skipSize");
+
+function selectSkip(size){
+ const data=skips[size];
+ if(!data)return;
+ document.getElementById("skipImage").src=data.image;
+ document.getElementById("skipImage").alt="Highway Waste "+data.title;
+ document.getElementById("skipVolume").textContent=data.volume;
+ document.getElementById("skipTitle").textContent=data.title;
+ document.getElementById("skipWeight").textContent=data.weight;
+ document.getElementById("skipUse").textContent=data.use;
+ document.getElementById("skipDelivery").textContent=data.delivery;
+ document.getElementById("skipWarning").textContent=data.warning;
+ skipSelect.value=size+" m³";
+ skipButtons.forEach(button=>{
+  button.classList.toggle("active",button.dataset.skip===size);
+ });
+}
+skipButtons.forEach(button=>{
+ button.addEventListener("click",()=>selectSkip(button.dataset.skip));
+});
+
+document.getElementById("quoteForm").addEventListener("submit",event=>{
+ event.preventDefault();
+ document.getElementById("formMessage").style.display="block";
+ event.target.reset();
+});
+
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
